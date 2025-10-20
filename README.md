@@ -38,7 +38,7 @@ The system automatically calculates a **Delay Probability (%)** and **Predicted 
 
 ## Architecture Flow
 
-```mermaid
+```
 flowchart TD
 A[Simulated Dataset & Model] --> B[Trained Delay Model (.pkl)]
 B --> C[ERPNext App Integration]
