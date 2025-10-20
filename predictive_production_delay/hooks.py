@@ -7,7 +7,15 @@ app_license = "mit"
 
 # Apps
 # ------------------
+after_install = "predictive_production_delay.install.add_custom_fields"
 
+before_uninstall = "predictive_production_delay.install.remove_custom_fields"
+
+scheduler_events = {
+    "daily": ["predictive_production_delay.tasks.predict_all_production_orders"]
+}
+
+app_include_js = ["/assets/predictive_production_delay/js/production_order_list.js"]
 # required_apps = []
 
 # Each item in the list will be shown as an app in the apps page
